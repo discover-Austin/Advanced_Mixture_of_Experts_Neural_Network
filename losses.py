@@ -5,14 +5,7 @@ from typing import Optional, Dict
 
 
 class MoELosses:
-    """
-    Advanced auxiliary losses for Mixture of Experts training.
-
-    These losses help ensure:
-    - Balanced expert utilization
-    - Stable training
-    - Efficient routing
-    """
+    """Auxiliary losses for Mixture of Experts training."""
 
     @staticmethod
     def load_balancing_loss(

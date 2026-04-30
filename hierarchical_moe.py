@@ -133,15 +133,7 @@ class HierarchicalMoE(nn.Module):
 
 
 class RecursiveMoE(nn.Module):
-    """
-    Recursive Mixture of Experts with arbitrary depth.
-
-    This allows creating exponentially deep hierarchies:
-    depth=1: Regular MoE
-    depth=2: MoE of MoEs
-    depth=3: MoE of MoE of MoEs
-    etc.
-    """
+    """Recursive Mixture of Experts with arbitrary depth."""
 
     def __init__(
         self,
@@ -229,12 +221,7 @@ class RecursiveMoE(nn.Module):
 
 
 class AdaptiveDepthMoE(nn.Module):
-    """
-    Adaptive Depth MoE: Dynamically determines routing depth per input.
-
-    Some inputs may need simple processing (shallow routing),
-    while others need complex processing (deep routing).
-    """
+    """Adaptive Depth MoE that dynamically determines routing depth per input."""
 
     def __init__(
         self,
