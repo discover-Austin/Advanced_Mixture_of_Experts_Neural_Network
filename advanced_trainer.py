@@ -16,14 +16,8 @@ from losses import CompositeMoELoss
 
 class AdvancedMoETrainer:
     """
-    Advanced trainer for MoE models with comprehensive features:
-    - TensorBoard logging
-    - Checkpointing
-    - Early stopping
-    - Learning rate scheduling
-    - Gradient clipping
-    - Visualization
-    - Expert utilization tracking
+    Trainer for MoE models with TensorBoard logging, checkpointing, early stopping,
+    LR scheduling, gradient clipping, visualization, and expert utilization tracking.
     """
 
     def __init__(

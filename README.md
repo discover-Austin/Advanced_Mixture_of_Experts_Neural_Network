@@ -586,6 +586,4 @@ MIT License - See LICENSE file for details
 
 Contributions welcome! Please see CONTRIBUTING.md for guidelines.
 
----
 
-**Built with PyTorch** | **Production-Ready** | **Exponentially Scalable**

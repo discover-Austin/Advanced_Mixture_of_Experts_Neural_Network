@@ -1,22 +1,15 @@
 #!/usr/bin/env python3
-"""
-Comprehensive experiment runner for MoE models.
-
-This script demonstrates all the advanced features of the expanded MoE framework.
-"""
+"""Experiment runner for MoE models."""
 
 import torch
 import torch.nn as nn
 import argparse
 from pathlib import Path
 
-# Import MoE models
 from m_o_e import MoE
 from sparse_moe import TopKSparseMoE, ExpertChoiceMoE
 from hierarchical_moe import HierarchicalMoE, RecursiveMoE
 from advanced_experts import DeepExpert, AttentionExpert, ResidualExpert
-
-# Import utilities
 from config import ExperimentConfig, create_config_from_template
 from data_loaders import get_data_loaders, get_flattened_mnist_loaders
 from advanced_trainer import AdvancedMoETrainer, create_optimizer, create_scheduler

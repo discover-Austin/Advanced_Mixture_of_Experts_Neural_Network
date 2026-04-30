@@ -28,7 +28,6 @@ class SyntheticDataset(Dataset):
         self.data = torch.randn(num_samples, input_size)
 
         # Generate labels based on data patterns
-        # Different experts should specialize in different patterns
         patterns = torch.randn(num_classes, input_size)
         similarities = torch.matmul(self.data, patterns.T)
         self.labels = torch.argmax(similarities, dim=1)
